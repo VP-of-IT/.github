@@ -6,15 +6,15 @@ Founded by [Dušan Boškić](https://github.com/DBoskic), former CTO and VP IT a
 
 ## Engagement models
 
-- **Fractional CTO** — monthly retainer covering technology roadmap, architecture and vendor decisions, and infrastructure and DevOps direction.
+- **Fractional CTO** — monthly retainer covering technology roadmap, architecture and vendor decisions, and infrastructure and hosting direction.
 - **Embedded tech lead** — hands-on leadership inside your team: architecture, code review and delivery ownership.
 - **Project delivery** — fixed-scope builds of full-stack web applications, APIs and integrations, and Chrome extensions (Manifest V3).
 - **Agency partnership** — subcontracted or white-label senior development capacity for agencies and consultancies.
-- **Project recovery** — assessment and stabilisation of stalled or failing software projects.
+- **Project recovery** — assessment and stabilization of stalled or failing software projects.
 
 ## Stack
 
-TypeScript, React, Node.js, Bun, PHP (LAMP), MERN, Electron, Chrome extensions (MV3), MySQL, PostgreSQL, MongoDB, Redis, self-hosted Linux.
+TypeScript, React, Node.js, Bun, PHP (LAMP), MERN, Electron, Chrome extensions (MV3), MySQL, PostgreSQL, MS SQL Server, MongoDB, Redis, self-hosted Linux.
 
 ## Working terms
 
